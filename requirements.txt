@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+albumentations
+opencv-python
+numpy
+pillow
+albumentations
+opencv-python
